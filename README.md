@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # 💬 Chat Multi-Protocolo (UDP & TCP)
 
 Este projeto implementa um sistema de chat funcional utilizando os protocolos de transporte **TCP** (Transmission Control Protocol) e **UDP** (User Datagram Protocol) para demonstrar a comunicação em rede.
